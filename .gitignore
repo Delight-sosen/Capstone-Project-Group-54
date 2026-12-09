@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# dbt artifacts
+target/
+dbt_packages/
+
+# Environment
+.env
+
+# Logs (directory kept via .gitkeep)
+!logs/.gitkeep
+logs/*
