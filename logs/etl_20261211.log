@@ -1,0 +1,29 @@
+2026-12-11 12:58:39,624 - ETL_Incremental - INFO - ETL Run started at 2026-12-11T11:58:39.624983+00:00
+2026-12-11 12:58:39,628 - ETL_Incremental - INFO - [START] categories at 2026-12-11T11:58:39.628996+00:00
+2026-12-11 12:58:41,416 - ETL_Incremental - INFO - [DONE] categories at 2026-12-11T11:58:41.412479+00:00, duration=1.78s, rows_read=8, rows_loaded=8
+2026-12-11 12:58:41,436 - ETL_Incremental - INFO - [START] products at 2026-12-11T11:58:41.436437+00:00
+2026-12-11 12:58:42,813 - ETL_Incremental - INFO - [DONE] products at 2026-12-11T11:58:42.813565+00:00, duration=1.38s, rows_read=48, rows_loaded=48
+2026-12-11 12:58:42,813 - ETL_Incremental - INFO - [START] customers at 2026-12-11T11:58:42.813565+00:00
+2026-12-11 12:58:44,599 - ETL_Incremental - INFO - [DONE] customers at 2026-12-11T11:58:44.597982+00:00, duration=1.78s, rows_read=1, rows_loaded=1
+2026-12-11 12:58:44,604 - ETL_Incremental - INFO - [START] addresses at 2026-12-11T11:58:44.603999+00:00
+2026-12-11 12:58:46,549 - ETL_Incremental - INFO - [DONE] addresses at 2026-12-11T11:58:46.549357+00:00, duration=1.95s, rows_read=1, rows_loaded=1
+2026-12-11 12:58:46,555 - ETL_Incremental - INFO - [START] orders at 2026-12-11T11:58:46.555109+00:00
+2026-12-11 12:58:48,323 - ETL_Incremental - INFO - [DONE] orders at 2026-12-11T11:58:48.323121+00:00, duration=1.77s, rows_read=10, rows_loaded=10
+2026-12-11 12:58:48,325 - ETL_Incremental - INFO - [START] order_items at 2026-12-11T11:58:48.325132+00:00
+2026-12-11 12:58:51,175 - ETL_Incremental - WARNING - WARNING: order_items has 15 rows with future-dated updated_at
+2026-12-11 12:58:51,959 - ETL_Incremental - INFO - [DONE] order_items at 2026-12-11T11:58:51.959188+00:00, duration=3.63s, rows_read=15, rows_loaded=15
+2026-12-11 12:58:52,108 - ETL_Incremental - INFO - [START] payments at 2026-12-11T11:58:52.108667+00:00
+2026-12-11 12:58:54,113 - ETL_Incremental - INFO - [DONE] payments at 2026-12-11T11:58:54.113395+00:00, duration=2.00s, rows_read=10, rows_loaded=10
+2026-12-11 12:58:54,115 - ETL_Incremental - INFO - 
+ETL SUMMARY
+2026-12-11 12:58:54,115 - ETL_Incremental - INFO - ============================================================
+2026-12-11 12:58:54,117 - ETL_Incremental - INFO - Table           | Status     | Read     | Loaded   | Dur(s)  
+2026-12-11 12:58:54,117 - ETL_Incremental - INFO - ------------------------------------------------------------
+2026-12-11 12:58:54,119 - ETL_Incremental - INFO - categories      | SUCCESS    | 8        | 8        | 1.78    
+2026-12-11 12:58:54,121 - ETL_Incremental - INFO - products        | SUCCESS    | 48       | 48       | 1.38    
+2026-12-11 12:58:54,123 - ETL_Incremental - INFO - customers       | SUCCESS    | 1        | 1        | 1.78    
+2026-12-11 12:58:54,125 - ETL_Incremental - INFO - addresses       | SUCCESS    | 1        | 1        | 1.95    
+2026-12-11 12:58:54,132 - ETL_Incremental - INFO - orders          | SUCCESS    | 10       | 10       | 1.77    
+2026-12-11 12:58:54,134 - ETL_Incremental - INFO - order_items     | SUCCESS    | 15       | 15       | 3.63    
+2026-12-11 12:58:54,136 - ETL_Incremental - INFO - payments        | SUCCESS    | 10       | 10       | 2.00    
+2026-12-11 12:58:54,136 - ETL_Incremental - INFO - ============================================================

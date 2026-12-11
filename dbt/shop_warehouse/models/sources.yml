@@ -1,0 +1,22 @@
+version: 2
+
+sources:
+  - name: staging
+    description: Staging schema containing raw ingested data from shop source
+    database: retail_dw
+    schema: staging
+    tables:
+      - name: customers
+        description: Raw customer records
+      - name: addresses
+        description: Raw customer address records
+      - name: orders
+        description: Raw order records
+      - name: products
+        description: Raw product catalog
+      - name: categories
+        description: Raw product categories
+      - name: order_items
+        description: Raw order line items
+      - name: payments
+        description: Raw payment transactions
